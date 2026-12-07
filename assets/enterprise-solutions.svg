@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="330" viewBox="0 0 960 330" role="img" aria-labelledby="title desc">
+  <title id="title">Sponsored by Aleksandar Kuzmanović — Enterprise Solutions</title>
+  <desc id="desc">One commerce engine. 158 storefront designs. Preview an electronics catalogue or hire Aleksandar to adapt and launch your store. Explore the catalogue.</desc>
+  <defs>
+    <linearGradient id="navy" x2="1" y2=".22" gradientUnits="objectBoundingBox"><stop stop-color="#090d15"/><stop offset="1" stop-color="#111d38"/></linearGradient>
+  </defs>
+  <rect width="960" height="330" rx="8" fill="url(#navy)"/>
+  <path d="M38 35h24" stroke="#d9b473" stroke-width="2"/>
+  <text x="73" y="40" font-family="monospace" font-size="15" letter-spacing="1.8" fill="#dfbe82">SPONSORED · ENTERPRISE SOLUTIONS</text>
+  <g font-family="Georgia, 'Times New Roman', serif" font-size="60">
+    <text x="36" y="110" fill="#faf8f1">One commerce engine.</text>
+    <text x="36" y="173" font-style="italic" fill="#dfbb7a">158 storefront designs.</text>
+  </g>
+  <text x="39" y="219" font-family="Arial, sans-serif" font-size="21" fill="#e2e3e8">Preview an electronics catalogue, or hire me to adapt and launch your store.</text>
+  <rect x="38" y="250" width="281" height="51" rx="4" fill="#dcba7a"/>
+  <text x="57" y="281" font-family="monospace" font-size="17" letter-spacing="1" fill="#171511">EXPLORE THE CATALOGUE</text>
+  <path d="M285 275h15m-6-6 6 6-6 6" fill="none" stroke="#171511" stroke-width="1.7"/>
+  <text x="344" y="281" font-family="Georgia, serif" font-style="italic" font-size="21" fill="#e1d9c9">By Aleksandar Kuzmanović</text>
+</svg>
