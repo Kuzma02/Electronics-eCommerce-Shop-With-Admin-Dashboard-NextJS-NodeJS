@@ -2,7 +2,7 @@
 
 [![Sponsored by Aleksandar Kuzmanović. Explore 158 storefront designs, preview an electronics catalogue, or hire me to adapt and launch your store.](assets/enterprise-solutions.svg)](https://www.kuzmanovicaleksandar.com/en/enterprise-solutions)
 
-<img width="3168" height="792" alt="banner-linkedin-v2-hands-low" src="https://github.com/user-attachments/assets/a258a02b-c49d-4663-a542-cf01624cf4ef" />
+[<img width="3168" height="792" alt="banner-linkedin-v2-hands-low" src="https://github.com/user-attachments/assets/a258a02b-c49d-4663-a542-cf01624cf4ef" />](https://www.kuzmanovicaleksandar.com/en)
 
 
 <p><b>Electronics eCommerce shop with admin dashboard in Next.js and Node.js</b> is a <b>free eCommerce store</b> developed using Next.js, Node.js and MySQL. The application is completely built from scratch(custom design) and completely responsive.
